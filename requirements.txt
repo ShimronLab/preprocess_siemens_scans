@@ -1,0 +1,7 @@
+twixtools
+numpy
+scipy
+matplotlib
+nibabel
+pygrappa
+# optional, outside pip: BART (Walsh coil maps; environment variable BART) and FreeSurfer 7.4 (mri_gradunwarp)

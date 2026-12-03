@@ -1,0 +1,28 @@
+# ---- never commit data: raw files, reconstructions, images derived from scans, vendor files
+*.dat
+*.npy
+*.npz
+*.nii
+*.nii.gz
+*.mgz
+*.mgh
+*.m3z
+*.cfl
+*.hdr
+*.h5
+*.mat
+*.dcm
+*.IMA
+*.grad
+*.coef
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.json
+data/
+outputs/
+# ---- Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
